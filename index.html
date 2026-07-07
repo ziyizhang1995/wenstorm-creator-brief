@@ -11,7 +11,7 @@
     HOSTING OPTIONS (pick one, edit the <form action> below):
 
     1. FORMSPREE (recommended, free 50/mo)
-       - Sign up at https://formspree.io with contact@wenstormcharge.com
+       - Sign up at https://formspree.io with affiliate@wenstormcharge.com
        - Create a new form → copy the endpoint (looks like https://formspree.io/f/xxxxxxxx)
        - Replace the action="" below
 
@@ -21,7 +21,7 @@
        - Change action to a Shopify Contact Form endpoint
 
     3. STANDALONE FILE (mailto fallback)
-       - The submit button falls back to mailto:contact@wenstormcharge.com if no
+       - The submit button falls back to mailto:affiliate@wenstormcharge.com if no
          endpoint is set. Works on desktop with a default mail client configured.
        - Best for quick tests; not reliable for phone-only recipients.
 
@@ -426,7 +426,7 @@
         <p style="font-size:13px; color:var(--grey-med); font-style:italic; margin-top:14px;">Once you submit, we ship within 3 business days. Questions before you sign? Just reply to the original email.</p>
       </form>
 
-      <footer>WenStorm · contact@wenstormcharge.com · wenstormcharge.com</footer>
+      <footer>WenStorm · affiliate@wenstormcharge.com · wenstormcharge.com</footer>
     </div>
   </div>
 
@@ -462,7 +462,7 @@
             successBox.style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
           } else {
-            let msg = 'There was a problem submitting your form. Please try again, or email contact@wenstormcharge.com directly.';
+            let msg = 'There was a problem submitting your form. Please try again, or email affiliate@wenstormcharge.com directly.';
             try {
               const err = await response.json();
               if (err.errors && err.errors.length) {
@@ -474,7 +474,7 @@
             submitBtn.textContent = 'Submit to Vicky';
           }
         } catch (netErr) {
-          alert('Network error: ' + netErr.message + '\n\nPlease try again, or email contact@wenstormcharge.com directly.');
+          alert('Network error: ' + netErr.message + '\n\nPlease try again, or email affiliate@wenstormcharge.com directly.');
           submitBtn.disabled = false;
           submitBtn.textContent = 'Submit to Vicky';
         }
@@ -493,7 +493,7 @@
       }
       const subject = encodeURIComponent(`Creator Brief — ${grouped.name?.[0] || 'submission'}`);
       const body = encodeURIComponent(lines.join('\n'));
-      const mailto = `mailto:contact@wenstormcharge.com?subject=${subject}&body=${body}`;
+      const mailto = `mailto:affiliate@wenstormcharge.com?subject=${subject}&body=${body}`;
       formContainer.style.display = 'none';
       successBox.style.display = 'block';
       window.location.href = mailto;
